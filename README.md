@@ -24,6 +24,14 @@ The agent evaluates trade-offs, risks, implementation complexity, return on inve
 
 ---
 
+## 🎥 Demo Video
+
+Watch the complete demo:
+
+https://studio.youtube.com/video/i2jXyNK9Po8/edit
+
+---
+
 ## Problem Statement
 
 Organizations often face competing investment priorities but lack a structured framework for evaluating options across financial, technical, operational, and risk dimensions.
