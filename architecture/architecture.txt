@@ -1,0 +1,14 @@
+AI Boardroom Architecture
+
+User Prompt
+      ↓
+AI Boardroom Agent
+      ↓
+GPT-4.1-mini
+      ↓
+Foundry IQ Knowledge Base
+      ├─ Decision Framework
+      ├─ Executive Board Principles
+      └─ Strategic Guidelines
+      ↓
+Executive Decision Recommendation

@@ -1,0 +1,16 @@
+AI Boardroom Demo
+
+Scenario:
+Our company has €1M to invest.
+
+Options:
+1. AI Agents
+2. Microsoft Fabric
+3. BI Modernization
+
+Demonstrate:
+- Knowledge retrieval
+- Executive analysis
+- Recommendation
+- Confidence level
+- Action plan
