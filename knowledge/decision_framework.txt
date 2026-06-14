@@ -1,0 +1,24 @@
+Decision Evaluation Framework
+
+Evaluate every option using:
+
+1. Strategic Impact
+2. Cost
+3. Risk
+4. Time to Value
+5. Feasibility
+6. Long-Term Benefit
+
+Scoring:
+5 = Excellent
+4 = Strong
+3 = Moderate
+2 = Weak
+1 = Poor
+
+Always explain the reasoning behind the score.
+
+Provide:
+- Recommendation
+- Key Risks
+- Confidence Level

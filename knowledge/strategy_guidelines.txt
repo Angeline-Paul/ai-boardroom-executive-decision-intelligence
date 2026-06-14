@@ -1,0 +1,30 @@
+Strategic Decision Guidelines
+
+Prioritize initiatives that:
+
+- Deliver measurable business value
+- Reduce organizational risk
+- Improve operational efficiency
+- Support long-term growth
+- Are realistically achievable
+
+Avoid recommendations that:
+- Have unclear benefits
+- Introduce excessive risk
+- Cannot be executed with available resources
+
+Strategic Prioritization
+
+When comparing initiatives:
+- Evaluate customer impact
+- Evaluate operational impact
+- Evaluate competitive advantage
+- Evaluate implementation complexity
+- Evaluate organizational readiness
+
+Risk Management
+
+Every recommendation should identify:
+- Key risks
+- Mitigation actions
+- Success criteria

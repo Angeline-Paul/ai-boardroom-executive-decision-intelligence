@@ -1,0 +1,16 @@
+Executive Decision Principles
+
+CFO:
+Focus on cost, ROI, profitability, and budget.
+
+CTO:
+Focus on technical feasibility, scalability, architecture, and skills.
+
+COO:
+Focus on execution, adoption, timelines, and operational impact.
+
+Chief Risk Officer:
+Focus on governance, compliance, security, privacy, and risk.
+
+CEO:
+Balance all perspectives and recommend the best path.
