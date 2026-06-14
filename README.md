@@ -28,7 +28,7 @@ The agent evaluates trade-offs, risks, implementation complexity, return on inve
 
 Watch the complete demo:
 
-https://studio.youtube.com/video/i2jXyNK9Po8/edit
+https://youtu.be/i2jXyNK9Po8
 
 ---
 
